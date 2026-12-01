@@ -2,7 +2,7 @@
   <img width="100%" alt="VIVEK SHARMA — Cybersecurity Enthusiast | Security Researcher | CTF Player" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&color=0:0D1117,65:102C34,100:07594A&text=VIVEK%20SHARMA&fontColor=00FF9C&fontSize=54&fontAlignY=39&animation=fadeIn&desc=Cybersecurity%20Enthusiast%20%7C%20Security%20Researcher%20%7C%20CTF%20Player&descSize=18&descAlignY=62" />
 </p>
 <p align="center">
-  <img alt="Cybersecurity interests" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=20&duration=2600&pause=1000&color=00D9FF&center=true&vCenter=true&width=360&height=40&lines=Cybersecurity+Enthusiast;Security+Researcher;CTF+Player;Learning+Ethical+Hacking;Building+Secure+Systems" />
+  <img alt="Cybersecurity Enthusiast · Security Researcher · CTF Player · Learning Ethical Hacking · Building Secure Systems" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=20&duration=2600&pause=1000&color=00D9FF&center=true&vCenter=true&width=360&height=40&lines=Cybersecurity+Enthusiast;Security+Researcher;CTF+Player;Learning+Ethical+Hacking;Building+Secure+Systems" />
 </p>
 
 ## About Me
@@ -15,7 +15,7 @@
 
 ## Security Projects / Labs
 
-These are planned portfolio entries.
+**Planned labs** · Each entry describes the question I want to investigate and the work I plan to share.
 
 > **Vulnerable Web Application Lab** <!-- [PROJECT_LINK] -->  
 > Study access control and input validation in a local training app, then document a fix for each finding.
@@ -24,7 +24,7 @@ These are planned portfolio entries.
 > Map group memberships in a Windows domain and record how they affect access to a shared folder.
 
 > **Network Traffic Analysis with Wireshark** <!-- [PROJECT_LINK] -->  
-> Annotate a packet capture from DNS lookup to TLS handshake.
+> Trace a browser connection from DNS lookup to TLS handshake and label the packets that explain each step.
 
 > **Python Security Automation Scripts** <!-- [PROJECT_LINK] -->  
 > Summarize failed sign-ins from sample authentication logs with repeatable Python scripts.
@@ -41,22 +41,22 @@ These are planned portfolio entries.
 ![Web Application Security](https://img.shields.io/badge/Web%20Application%20Security-142B32?style=flat-square)
 ![OWASP Top 10](https://img.shields.io/badge/OWASP%20Top%2010-142B32?style=flat-square)
 ![Vulnerability Assessment](https://img.shields.io/badge/Vulnerability%20Assessment-142B32?style=flat-square)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-142B32?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-142B32?style=flat-square&logo=burpsuite&logoColor=00FF9C)
 ![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-142B32?style=flat-square)
 
 **Networks and investigation**  
 ![Network Security](https://img.shields.io/badge/Network%20Security-142B32?style=flat-square)
 ![Nmap](https://img.shields.io/badge/Nmap-142B32?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-142B32?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-142B32?style=flat-square&logo=wireshark&logoColor=00D9FF)
 ![Metasploit](https://img.shields.io/badge/Metasploit-142B32?style=flat-square)
 ![Digital Forensics](https://img.shields.io/badge/Digital%20Forensics-142B32?style=flat-square)
 
 **Systems and scripting**  
 ![Linux](https://img.shields.io/badge/Linux-142B32?style=flat-square)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-142B32?style=flat-square)
-![Python](https://img.shields.io/badge/Python-142B32?style=flat-square)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-142B32?style=flat-square&logo=kalilinux&logoColor=00D9FF)
+![Python](https://img.shields.io/badge/Python-142B32?style=flat-square&logo=python&logoColor=00FF9C)
 ![Bash](https://img.shields.io/badge/Bash-142B32?style=flat-square)
-![Git](https://img.shields.io/badge/Git-142B32?style=flat-square)
+![Git](https://img.shields.io/badge/Git-142B32?style=flat-square&logo=git&logoColor=00D9FF)
 
 ## Currently Learning
 
@@ -72,8 +72,8 @@ These are planned portfolio entries.
 
 ## CTF Platforms
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-142B32?style=flat-square)](https://tryhackme.com/)
-[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-142B32?style=flat-square)](https://www.hackthebox.com/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-142B32?style=flat-square&logo=tryhackme&logoColor=00FF9C)](https://tryhackme.com/)
+[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-142B32?style=flat-square&logo=hackthebox&logoColor=00FF9C)](https://www.hackthebox.com/)
 [![picoCTF](https://img.shields.io/badge/picoCTF-142B32?style=flat-square)](https://picoctf.org/)
 
 ## GitHub Stats
@@ -105,7 +105,7 @@ These are planned portfolio entries.
 
 ## Connect With Me
 
-I'm especially interested in internships where I can investigate web application findings, analyze network traffic, or write small Python tools.
+Have a cybersecurity internship or a student lab to collaborate on? I'm interested in web application findings, packet analysis, and Python tools.
 
 [![GitHub · viveksharma-cs](https://img.shields.io/badge/GitHub%20%C2%B7%20viveksharma--cs-142B32?style=flat-square)](https://github.com/viveksharma-cs)
 
