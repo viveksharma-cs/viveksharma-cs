@@ -34,6 +34,28 @@ jobs:
           options: username=viveksharma-cs&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00FF9C&layout=compact
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Use public profile counts if the stats provider returns an error card
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if grep -q 'data-testid="message"' profile/stats.svg; then
+            python3 - <<'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+          from xml.etree import ElementTree as ET
+
+          data = json.loads(subprocess.check_output(["gh", "api", "users/viveksharma-cs"]))
+          svg = ET.Element("svg", xmlns="http://www.w3.org/2000/svg", viewBox="0 0 440 132", width="440", height="132")
+          ET.SubElement(svg, "rect", width="440", height="132", rx="8", fill="#0D1117")
+          labels = ET.SubElement(svg, "g", {"font-family": "system-ui, sans-serif"})
+          ET.SubElement(labels, "text", x="20", y="35", fill="#00FF9C", **{"font-size": "20"}).text = "Public GitHub activity"
+          for x, field, label in [(20, "public_repos", "Public repos"), (175, "followers", "Followers"), (315, "public_gists", "Public gists")]:
+              ET.SubElement(labels, "text", x=str(x), y="79", fill="#00D9FF", **{"font-size": "26"}).text = str(int(data[field]))
+              ET.SubElement(labels, "text", x=str(x), y="105", fill="#C9D1D9", **{"font-size": "15"}).text = label
+          ET.ElementTree(svg).write(Path("profile/stats.svg"), encoding="utf-8")
+          PY
+          fi
       - name: Publish generated SVGs
         run: |
           git config user.name "github-actions[bot]"
