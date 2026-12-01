@@ -1,116 +1,126 @@
-<p align="center">
-  <img width="100%" alt="VIVEK SHARMA — Cybersecurity Enthusiast | Security Researcher | CTF Player" src="https://capsule-render.vercel.app/api?type=waving&height=200&section=header&color=0:0D1117,65:102C34,100:07594A&text=VIVEK%20SHARMA&fontColor=00FF9C&fontSize=54&fontAlignY=39&animation=fadeIn&desc=Cybersecurity%20Enthusiast%20%7C%20Security%20Researcher%20%7C%20CTF%20Player&descSize=18&descAlignY=62" />
-</p>
-<p align="center">
-  <img alt="Cybersecurity Enthusiast · Security Researcher · CTF Player · Learning Ethical Hacking · Building Secure Systems" src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=20&duration=2600&pause=1000&color=00D9FF&center=true&vCenter=true&width=360&height=40&lines=Cybersecurity+Enthusiast;Security+Researcher;CTF+Player;Learning+Ethical+Hacking;Building+Secure+Systems" />
-</p>
+<!-- Replace every YOUR_USERNAME with your GitHub username -->
 
-## About Me
+<div align="center">
 
-- I'm a computer science student specializing in cybersecurity, with an interest in ethical hacking and secure software development.
-- I'm learning how web applications handle requests, how networks move packets, and how to investigate both with Linux and Python.
-- I practice through CTF challenges and security labs, where I can test an idea and explain what the evidence shows.
-- I'm interested in vulnerability assessment, the OWASP Top 10, and automating repetitive security tasks.
-- I'm open to cybersecurity internships, entry-level roles, and collaborative security projects.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:0f3460,100:00ff9c&height=220&section=header&text=Vivek%20Sharma&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20CTF%20Player%20%7C%20Security%20Researcher&descAlignY=60&descSize=18" width="100%"/>
 
-## Security Projects / Labs
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+B.Tech+CSE+%40+IILM+University;%24+nmap+-sV+--script+vuln+target;%24+python3+exploit.py+%23+CTF+mode+ON;%24+tail+-f+%2Fvar%2Flog%2Fids.log;%24+echo+%22Break+it.+Understand+it.+Secure+it.%22" alt="Typing SVG" />
+</a>
 
-**Planned labs** · Each entry describes the question I want to investigate and the work I plan to share.
+<br/>
 
-> **Vulnerable Web Application Lab** <!-- [PROJECT_LINK] -->  
-> Study access control and input validation in a local training app, then document a fix for each finding.
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Visitors&color=00ff9c&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=0f3460)
 
-> **Active Directory Home Lab** <!-- [PROJECT_LINK] -->  
-> Map group memberships in a Windows domain and record how they affect access to a shared folder.
+</div>
 
-> **Network Traffic Analysis with Wireshark** <!-- [PROJECT_LINK] -->  
-> Trace a browser connection from DNS lookup to TLS handshake and label the packets that explain each step.
+---
 
-> **Python Security Automation Scripts** <!-- [PROJECT_LINK] -->  
-> Summarize failed sign-ins from sample authentication logs with repeatable Python scripts.
+## 🛰️ `~/about`
 
-> **CTF Writeups** <!-- [PROJECT_LINK] -->  
-> Explain the clues, evidence, and reasoning behind completed challenges that permit public writeups.
+```bash
+$ cat about.txt
+```
 
-> **Malware Analysis Notes** <!-- [PROJECT_LINK] -->  
-> Practice static triage with training artifacts and distinguish observed metadata from hypotheses.
+- 🎓 B.Tech CSE student at **IILM University, Greater Noida**
+- 🔐 Focused on **cybersecurity, CTF competitions and applied security research**
+- 🧠 Researching **intrusion detection systems** – co-authored **L-IDS**, a lightweight IDS for cloud VMs, published on **IEEE Xplore (CISCT 2026, Dehradun)**
+- 🚩 Playing CTFs across web, crypto, stego, forensics and reverse engineering
+- 🎯 Goal: grow into a full-time offensive / defensive security role
 
-## Security Focus
+---
 
-**Web and assessment**  
-![Web Application Security](https://img.shields.io/badge/Web%20Application%20Security-142B32?style=flat-square)
-![OWASP Top 10](https://img.shields.io/badge/OWASP%20Top%2010-142B32?style=flat-square)
-![Vulnerability Assessment](https://img.shields.io/badge/Vulnerability%20Assessment-142B32?style=flat-square)
-![Burp Suite](https://img.shields.io/badge/Burp%20Suite-142B32?style=flat-square&logo=burpsuite&logoColor=00FF9C)
-![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-142B32?style=flat-square)
+## 🧰 `~/arsenal`
 
-**Networks and investigation**  
-![Network Security](https://img.shields.io/badge/Network%20Security-142B32?style=flat-square)
-![Nmap](https://img.shields.io/badge/Nmap-142B32?style=flat-square)
-![Wireshark](https://img.shields.io/badge/Wireshark-142B32?style=flat-square&logo=wireshark&logoColor=00D9FF)
-![Metasploit](https://img.shields.io/badge/Metasploit-142B32?style=flat-square)
-![Digital Forensics](https://img.shields.io/badge/Digital%20Forensics-142B32?style=flat-square)
+<div align="center">
 
-**Systems and scripting**  
-![Linux](https://img.shields.io/badge/Linux-142B32?style=flat-square)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-142B32?style=flat-square&logo=kalilinux&logoColor=00D9FF)
-![Python](https://img.shields.io/badge/Python-142B32?style=flat-square&logo=python&logoColor=00FF9C)
-![Bash](https://img.shields.io/badge/Bash-142B32?style=flat-square)
-![Git](https://img.shields.io/badge/Git-142B32?style=flat-square&logo=git&logoColor=00D9FF)
+![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## Currently Learning
+</div>
 
-| Area | Current practice |
-| --- | --- |
-| 🌐 Web application security | Reading HTTP requests and responses in Burp Suite and tracing session cookies. |
-| 📡 Network analysis | Comparing services identified by Nmap in my lab with traffic observed in Wireshark. |
-| 🐧 Linux fundamentals | Practicing file permissions, process inspection, and Bash pipelines in Kali Linux. |
-| 🐍 Python for security | Turning manual log reviews into small scripts with repeatable output. |
-| 🧩 Guided labs | Working through TryHackMe rooms and recording how I approached each exercise. |
+| Domain | What I do |
+|---|---|
+| 🌐 **Web Exploitation** | SQLi, XSS, SSRF, auth bypass, logic flaws |
+| 🔑 **Cryptography** | Classical ciphers, RSA/AES misuse, hash attacks |
+| 🖼️ **Steganography** | Image/audio/file-carving, hidden payloads |
+| 🔍 **Forensics** | Disk, memory and PCAP analysis |
+| ⚙️ **Reverse Engineering** | Binary analysis, crackmes, static + dynamic debugging |
+| 🛡️ **Intrusion Detection** | Lightweight detection models for cloud environments |
 
-**Certifications** · Currently pursuing
+---
 
-## CTF Platforms
+## 🧊 `~/activity` – 3D Contribution Graph
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-142B32?style=flat-square&logo=tryhackme&logoColor=00FF9C)](https://tryhackme.com/)
-[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-142B32?style=flat-square&logo=hackthebox&logoColor=00FF9C)](https://www.hackthebox.com/)
-[![picoCTF](https://img.shields.io/badge/picoCTF-142B32?style=flat-square)](https://picoctf.org/)
+<div align="center">
 
-## GitHub Stats
+<img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" width="100%"/>
 
-<p align="center">
-  <img width="440" src="./profile/stats.svg" alt="Public GitHub activity" />
-  <img width="320" src="./profile/top-langs.svg" alt="Languages used in public repositories" />
-</p>
-<p align="center">
-  <img width="480" src="https://streak-stats.demolab.com?user=viveksharma-cs&theme=tokyonight&hide_border=true&background=0D1117&ring=00FF9C&fire=00D9FF" alt="GitHub contribution streak" />
-</p>
+</div>
 
-### Contribution Calendar
+> The graph above is generated by a GitHub Action (see `.github/workflows/profile-3d.yml`) and refreshes daily.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
-    <img width="100%" src="./profile-3d-contrib/profile-green.svg" alt="3D calendar of my GitHub contributions" />
-  </picture>
-</p>
+---
 
-<details>
-  <summary>Play the contribution snake</summary>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-    <img width="100%" src="./profile/snake.svg" alt="Animated snake tracing my contribution calendar" />
-  </picture>
-</details>
+## 📊 `~/stats`
 
-## Connect With Me
+<div align="center">
 
-Have a cybersecurity internship or a student lab to collaborate on? I'm interested in web application findings, packet analysis, and Python tools.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0d0221" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0d0221" />
 
-[![GitHub · viveksharma-cs](https://img.shields.io/badge/GitHub%20%C2%B7%20viveksharma--cs-142B32?style=flat-square)](https://github.com/viveksharma-cs)
+<br/>
 
-<!-- Fill in a contact link and move its badge outside this comment to publish it.
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-142B32?style=flat-square)]([ADD_LINKEDIN_URL])
-[![Email](https://img.shields.io/badge/Email-142B32?style=flat-square)](mailto:[ADD_EMAIL])
-[![Portfolio](https://img.shields.io/badge/Portfolio-142B32?style=flat-square)]([ADD_PORTFOLIO_URL])
--->
+<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=radical&hide_border=true&background=0d0221" height="170"/>
+
+</div>
+
+---
+
+## 🚩 `~/ctf`
+
+<div align="center">
+
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/YOUR_THM_USERNAME)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/YOUR_HTB_ID)
+[![picoCTF](https://img.shields.io/badge/picoCTF-C0392B?style=for-the-badge&logoColor=white)](https://play.picoctf.org/users/YOUR_PICO_USERNAME)
+
+</div>
+
+Writeups and notes: **[add your blog / writeups repo link here]**
+
+---
+
+## 🔬 `~/research`
+
+**L-IDS – Lightweight Intrusion Detection System for Cloud VMs**
+Published at **CISCT 2026, Dehradun** (IEEE Xplore). Designed to detect intrusions in cloud virtual machines with a small resource footprint.
+
+[📄 Read the paper](https://ieeexplore.ieee.org/) · [💻 Code](https://github.com/YOUR_USERNAME)
+
+---
+
+## 🤝 `~/contact`
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00ff9c?style=for-the-badge&logo=firefox&logoColor=black)](https://YOUR_SITE)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:0f3460,100:0d0221&height=120&section=footer" width="100%"/>
+
+*"The quieter you become, the more you can hear."*
+
+</div>
