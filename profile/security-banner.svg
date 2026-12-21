@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">D3T0X cybersecurity banner</title>
+  <desc id="desc">A cyan telemetry trace and shield on a dark navy grid.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#081421"/><stop offset="1" stop-color="#123047"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#2DD4BF" stop-opacity=".23"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#B4D3E7" stroke-opacity=".13"/>
+    </pattern>
+    <linearGradient id="signal">
+      <stop stop-color="#37DAC7" stop-opacity=".2"/><stop offset=".64" stop-color="#57EADA"/><stop offset="1" stop-color="#BAFFF3" stop-opacity=".45"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="258" rx="18" fill="url(#background)" stroke="#34546A" stroke-width="2"/>
+  <rect x="16" y="16" width="1168" height="228" rx="8" fill="url(#grid)"/>
+  <ellipse cx="988" cy="122" rx="168" ry="120" fill="url(#halo)"/>
+  <g fill="none" stroke="#9BEFE4" stroke-width="2" stroke-linejoin="round">
+    <path d="M47 63V42h21m1085 21V42h-21M47 197v21h21m1085-21v21h-21" opacity=".6"/>
+    <circle cx="988" cy="126" r="72" stroke-dasharray="3 9" opacity=".36"/>
+    <path d="M988 66c17 14 35 18 51 21v39c0 33-23 55-51 68-28-13-51-35-51-68V87c16-3 34-7 51-21Z" fill="#0B2334" stroke-width="3"/>
+    <path d="M962 126h11l8-13 10 26 8-14h14" stroke="#57EADA" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <path d="M82 186h126l14-10 14 10h101l16-18 15 18h122l17-12 15 12h82l17-28 20 45 22-75 24 58h88l18-20 18 20h65" fill="none" stroke="url(#signal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="663" cy="128" r="4" fill="#A7FFF0"/>
+  <g font-family="ui-monospace, Consolas, monospace">
+    <text x="82" y="102" fill="#EDF8FC" font-size="44" font-weight="700" letter-spacing="6">D3T0X</text>
+    <text x="84" y="137" fill="#9BEFE4" font-size="17" letter-spacing="2">CYBERSECURITY / CLOUD TELEMETRY</text>
+  </g>
+</svg>
