@@ -1,126 +1,27 @@
-<!-- Replace every YOUR_USERNAME with your GitHub username -->
+<img src="./profile/security-banner.svg" alt="D3T0X cybersecurity banner with a shield and a telemetry trace" width="100%">
 
-<div align="center">
+# Vivek Sharma
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0221,50:0f3460,100:00ff9c&height=220&section=header&text=Vivek%20Sharma&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20%7C%20CTF%20Player%20%7C%20Security%20Researcher&descAlignY=60&descSize=18" width="100%"/>
+**B.Tech CSE (Cyber Security) student · IILM University, Greater Noida**
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&center=true&vCenter=true&width=650&lines=%24+whoami+%E2%86%92+B.Tech+CSE+%40+IILM+University;%24+nmap+-sV+--script+vuln+target;%24+python3+exploit.py+%23+CTF+mode+ON;%24+tail+-f+%2Fvar%2Flog%2Fids.log;%24+echo+%22Break+it.+Understand+it.+Secure+it.%22" alt="Typing SVG" />
-</a>
+I work on security monitoring and applied security research. My current focus is using Python, network analysis, and system telemetry to understand unusual activity and make alerts easier to investigate. I'm interested in internships in security operations, threat research, and cloud security.
 
-<br/>
+## Featured work
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Visitors&color=00ff9c&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=0f3460)
+### [L-IDS | Lightweight Intrusion Detection for Cloud VMs](https://github.com/viveksharma-cs/L-IDS_Project#readme)
 
-</div>
+A team-built Python prototype that turns VM telemetry into a live anomaly dashboard. It uses adaptive baselines to flag sustained deviations and exports alerts to CSV for analysis. The included simulator runs without VirtualBox.
 
----
+**Research:** I co-authored [*Lightweight Intrusion Detection System for Cloud Virtual Machines: A VMM-Level Statistical Approach*](https://doi.org/10.1109/CISCT69589.2026.11726967), IEEE CISCT 2026.
 
-## 🛰️ `~/about`
+### [Secure Digital Voting | Blockchain Research Prototype](https://github.com/viveksharma-cs/Secure-Voting-System-Using-Blockchain#readme)
 
-```bash
-$ cat about.txt
-```
+A team project exploring how to keep identity verification off-chain while recording ballot commitments on Ethereum. Built with Solidity, Node.js, React, and MongoDB. This is a research prototype, not production election software.
 
-- 🎓 B.Tech CSE student at **IILM University, Greater Noida**
-- 🔐 Focused on **cybersecurity, CTF competitions and applied security research**
-- 🧠 Researching **intrusion detection systems** – co-authored **L-IDS**, a lightweight IDS for cloud VMs, published on **IEEE Xplore (CISCT 2026, Dehradun)**
-- 🚩 Playing CTFs across web, crypto, stego, forensics and reverse engineering
-- 🎯 Goal: grow into a full-time offensive / defensive security role
+## Technical skills
 
----
+- **Security and networking:** Intrusion detection, security monitoring, log analysis, Wireshark, TCP/IP and DNS
+- **Development and data:** Python, Flask, pandas, SQL, Git
+- **Systems and labs:** Linux, VirtualBox, authorized CTF practice
 
-## 🧰 `~/arsenal`
-
-<div align="center">
-
-![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-| Domain | What I do |
-|---|---|
-| 🌐 **Web Exploitation** | SQLi, XSS, SSRF, auth bypass, logic flaws |
-| 🔑 **Cryptography** | Classical ciphers, RSA/AES misuse, hash attacks |
-| 🖼️ **Steganography** | Image/audio/file-carving, hidden payloads |
-| 🔍 **Forensics** | Disk, memory and PCAP analysis |
-| ⚙️ **Reverse Engineering** | Binary analysis, crackmes, static + dynamic debugging |
-| 🛡️ **Intrusion Detection** | Lightweight detection models for cloud environments |
-
----
-
-## 🧊 `~/activity` – 3D Contribution Graph
-
-<div align="center">
-
-<img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" width="100%"/>
-
-</div>
-
-> The graph above is generated by a GitHub Action (see `.github/workflows/profile-3d.yml`) and refreshes daily.
-
----
-
-## 📊 `~/stats`
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0d0221" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&hide_border=true&bg_color=0d0221" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=radical&hide_border=true&background=0d0221" height="170"/>
-
-</div>
-
----
-
-## 🚩 `~/ctf`
-
-<div align="center">
-
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/YOUR_THM_USERNAME)
-[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://app.hackthebox.com/users/YOUR_HTB_ID)
-[![picoCTF](https://img.shields.io/badge/picoCTF-C0392B?style=for-the-badge&logoColor=white)](https://play.picoctf.org/users/YOUR_PICO_USERNAME)
-
-</div>
-
-Writeups and notes: **[add your blog / writeups repo link here]**
-
----
-
-## 🔬 `~/research`
-
-**L-IDS – Lightweight Intrusion Detection System for Cloud VMs**
-Published at **CISCT 2026, Dehradun** (IEEE Xplore). Designed to detect intrusions in cloud virtual machines with a small resource footprint.
-
-[📄 Read the paper](https://ieeexplore.ieee.org/) · [💻 Code](https://github.com/YOUR_USERNAME)
-
----
-
-## 🤝 `~/contact`
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-00ff9c?style=for-the-badge&logo=firefox&logoColor=black)](https://YOUR_SITE)
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:0f3460,100:0d0221&height=120&section=footer" width="100%"/>
-
-*"The quieter you become, the more you can hear."*
-
-</div>
+[Browse my repositories](https://github.com/viveksharma-cs?tab=repositories)
